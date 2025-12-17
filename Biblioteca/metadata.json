@@ -1,0 +1,5 @@
+{
+  "name": "Biblioteca",
+  "description": "Uma biblioteca pessoal inteligente para gerenciar seus livros lidos e leituras futuras, com preenchimento automático via IA.",
+  "requestFramePermissions": []
+}
